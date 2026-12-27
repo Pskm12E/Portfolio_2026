@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.local
+*.log
+.env*
+!.env.example
+.vercel/
+
+# Local workspace, originals and review captures
+.impeccable/
+.serena/
+.backup/
+/output/
+/tmp/
+/assets/
+/AGENTS.md
+/CLAUDE.md
+/PRODUCT.md
+/DESIGN.md
+/public/assets/*.source.txt
+/public/assets/*.prompt.*
+/public/assets/*.webp.json
