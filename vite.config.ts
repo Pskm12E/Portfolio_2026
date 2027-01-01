@@ -10,6 +10,7 @@ export default defineConfig({
   },
   build: {
     rollupOptions: {
+      input: ["index.html", "demos/hi-management/index.html"],
       output: { manualChunks: { three: ["three"], motion: ["motion/react"] } },
     },
   },

@@ -166,9 +166,9 @@ function PlizShot() {
     <img
       src="/assets/pliz-overview.webp"
       width="1264"
-      height="1348"
+      height="890"
       loading="lazy"
-      alt="PLiZ railway maintenance planning workspace from the project repository"
+      alt="PLiZ railway maintenance planning workspace"
     />
   );
 }

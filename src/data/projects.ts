@@ -255,7 +255,7 @@ const entries: Project[] = [
     ],
     live: {
       label: "Open demo",
-      href: "https://hi-lite-hi-management.vercel.app/",
+      href: "/demos/hi-management/",
     },
     codeNote: "Private repository",
   },
@@ -361,7 +361,7 @@ const entries: Project[] = [
       "An AI-powered digital wardrobe that plans outfits around the clothes you already own, the occasion and the weather.",
     category: "Data & AI",
     context: "Hackathon",
-    stack: ["Next.js", "TypeScript", "Agnes AI API"],
+    stack: ["React", "TypeScript", "Supabase", "Agnes AI API"],
     repositories: ["Fitz"],
     highlights: [
       "Won 1st place at the Agnes AI Hackathon Singapore 2026, held at Singapore Management University.",
@@ -369,7 +369,7 @@ const entries: Project[] = [
       "Aims to reduce impulse buying, wardrobe clutter and unnecessary spending.",
       "Built with a five-person SIT team, from the idea and prototype through to the poster and pitch.",
     ],
-    code: { label: "Code", href: `${GITHUB}/Fitz` },
+    code: { label: "Code", href: "https://github.com/nyx-ulrix/Fitz" },
     award: { place: "1st place", event: "Agnes AI Hackathon 2026" },
     visual: "fitz",
   },

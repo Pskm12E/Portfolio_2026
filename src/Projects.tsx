@@ -140,7 +140,8 @@ function ProjectCard({
               <a
                 className="card-link"
                 href={project.live.href}
-                {...external(project.live.href)}
+                target="_blank"
+                rel="noreferrer"
                 aria-label={`${project.live.label}: ${project.title}`}
               >
                 Live
@@ -285,7 +286,8 @@ function ProjectDialog({
             <a
               className="button small outline"
               href={project.live.href}
-              {...external(project.live.href)}
+              target="_blank"
+              rel="noreferrer"
             >
               {project.live.label}
               <ArrowUpRight size={16} />
